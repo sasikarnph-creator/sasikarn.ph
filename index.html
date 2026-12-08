@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: #f0f7ff;
+            color: #334155;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: linear-gradient(180deg, #5ba4e5, #2879bd);
+            min-height: 100vh;
+            color: white;
+            padding: 35px 25px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+        }
+
+        .sidebar .nav-link {
+            color: white;
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background: rgba(255, 255, 255, 0.25);
+            color: white;
+        }
+
+        .sidebar hr {
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* Main content */
+        .main-content {
+            padding: 50px;
+        }
+
+        .welcome {
+            background: linear-gradient(120deg, #d9edff, #ffffff);
+            border-radius: 20px;
+            padding: 45px;
+            margin-bottom: 30px;
+        }
+
+        .section-card {
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(55, 120, 180, 0.08);
+            border-left: 5px solid #58a5e5;
+        }
+
+        .section-title {
+            color: #2879bd;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .skill-badge {
+            background: #e1f1ff;
+            color: #2879bd;
+            padding: 9px 18px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        .contact-icon {
+            color: #dceeff;
+            margin-right: 8px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                min-height: auto;
+            }
+
+            .main-content {
+                padding: 20px;
+            }
+
+            .welcome {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- LEFT SIDEBAR NAVBAR -->
+            <div class="col-md-3 col-lg-3 sidebar">
+
+                <div class="text-center mb-4">
+                    <img src="G.jpeg" class="profile-img mb-3" alt="Profile">
+
+                    <h4 class="fw-bold">ศศิกานต์ ภักดิ์โพธิ์</h4>
+                    <p class="small"> นักศึกษา | สาขาระบบสารสนเทศ</p>
+                </div>
+
+                <hr>
+
+                <h6 class="fw-bold mb-3">PERSONAL INFORMATION</h6>
+
+                <p><i class="bi bi-envelope contact-icon"></i>
+                    sasikarn.ph@rmuti.ac.th</p>
+
+                <p><i class="bi bi-telephone contact-icon"></i>
+                    0981516269</p>
+
+                <p><i class="bi bi-geo-alt contact-icon"></i>
+                    Nakhon Ratchasima, Thailand</p>
+
+                <p><i class="bi bi-calendar contact-icon"></i>
+                    1/06/2006</p>
+
+                <hr>
+
+                <h6 class="fw-bold mb-3">NAVIGATION</h6>
+
+                <nav class="nav flex-column">
+                    <a class="nav-link active" href="#home">
+                        <i class="bi bi-house me-2"></i> Home
+                    </a>
+
+                    <a class="nav-link" href="#about">
+                        <i class="bi bi-person me-2"></i> About Me
+                    </a>
+
+                    <a class="nav-link" href="#education">
+                        <i class="bi bi-mortarboard me-2"></i> Education
+                    </a>
+
+                    <a class="nav-link" href="#skills">
+                        <i class="bi bi-stars me-2"></i> Skills
+                    </a>
+
+                    <a class="nav-link" href="#experience">
+                        <i class="bi bi-briefcase me-2"></i> Experience
+                    </a>
+
+                    <a class="nav-link" href="#contact">
+                        <i class="bi bi-chat-dots me-2"></i> Contact
+                    </a>
+                </nav>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-md-9 col-lg-9 main-content">
+
+                <!-- HOME -->
+                <section id="home" class="welcome">
+                    <span class="badge bg-primary mb-3">
+                        WELCOME TO MY RESUME
+                    </span>
+
+                    <h1 class="fw-bold">
+                        Hello, I'm <span class="text-primary">
+                            ศศิกานต์ ภักดิ์โพธิ์
+                        </span>
+                    </h1>
+
+                    <h5 class="text-secondary mt-3">
+                        Welcome to my personal portfolio website.
+                    </h5>
+
+                    <p class="mt-3 text-secondary">
+                        I am a student who is passionate about technology,
+                        creativity and learning new things.
+                        This website introduces my background,
+                        education and skills.
+                    </p>
+
+                    <a href="#about" class="btn btn-primary rounded-pill px-4 mt-2">
+                        About Me <i class="bi bi-arrow-right"></i>
+                    </a>
+                </section>
+
+                <!-- ABOUT -->
+                <section id="about" class="section-card">
+                    <h4 class="section-title">
+                        <i class="bi bi-person-circle me-2"></i>
+                        About Me
+                    </h4>
+
+                    <p>
+                        สวัสดีค่ะ ดิฉันชื่อ ศศิกานต์ ภักดิ์โพธิ์
+                        เป็นนักศึกษาที่มีความสนใจด้านเทคโนโลยี
+                        การออกแบบเว็บไซต์ และการพัฒนาโปรแกรม
+                        มีความตั้งใจเรียนรู้สิ่งใหม่ ๆ
+                        และพร้อมพัฒนาทักษะของตนเองอยู่เสมอ
+                    </p>
+                </section>
+
+                <!-- EDUCATION -->
+                <section id="education" class="section-card">
+                    <h4 class="section-title">
+                        <i class="bi bi-mortarboard me-2"></i>
+                        Education
+                    </h4>
+
+                    <h6 class="fw-bold">Bachelor's Degree</h6>
+                    <p class="text-secondary mb-1">
+                        มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน / คณะ บริหารธุรกิจ / สาขา ระบบสารสนเทศ
+                    </p>
+                    <small class="text-primary">2024 - Present</small>
+                </section>
+
+                <!-- SKILLS -->
+                <section id="skills" class="section-card">
+                    <h4 class="section-title">
+                        <i class="bi bi-stars me-2"></i>
+                        My Skills
+                    </h4>
+
+                    <span class="skill-badge">HTML</span>
+                    <span class="skill-badge">CSS</span>
+                    <span class="skill-badge">Bootstrap 5</span>
+                    <span class="skill-badge">Java</span>
+                    <span class="skill-badge">Database</span>
+                    <span class="skill-badge">Microsoft Office</span>
+                </section>
+
+                <!-- EXPERIENCE -->
+                <section id="experience" class="section-card">
+                    <h4 class="section-title">
+                        <i class="bi bi-briefcase me-2"></i>
+                        Experience & Activities
+                    </h4>
+
+                    <h6 class="fw-bold">Web Design Project</h6>
+                    <p class="text-secondary">
+                        ออกแบบและพัฒนาเว็บไซต์ด้วย HTML,
+                        CSS และ Bootstrap 5
+                    </p>
+
+                    <h6 class="fw-bold mt-3">Database Project</h6>
+                    <p class="text-secondary">
+                        ออกแบบฐานข้อมูลและ ER Diagram
+                        สำหรับระบบจัดการข้อมูล
+                    </p>
+                </section>
+
+                <!-- CONTACT -->
+                <section id="contact" class="section-card">
+                    <h4 class="section-title">
+                        <i class="bi bi-chat-dots me-2"></i>
+                        Contact Me
+                    </h4>
+
+                    <p><i class="bi bi-envelope text-primary me-2"></i>
+                        sasikarn.ph@rmuti.ac.th</p>
+
+                    <p><i class="bi bi-telephone text-primary me-2"></i>
+                        0981516269</p>
+
+                    <p><i class="bi bi-facebook text-primary me-2"></i>
+                        Facebook: Gam Sasikarn </p>
+                </section>
+
+                <!-- FOOTER -->
+                <footer class="text-center text-secondary py-3">
+                    <small>© 2026 My Resume | Designed with Bootstrap 5</small>
+                </footer>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
